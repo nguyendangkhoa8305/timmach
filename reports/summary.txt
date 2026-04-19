@@ -1,0 +1,42 @@
+
+HEART DISEASE PREDICTION PROJECT - SUMMARY REPORT
+================================================
+
+Dataset Information:
+- Total samples: 1025
+- Training samples: 820
+- Test samples: 205
+
+Models Evaluated:
+Logistic Regression, Decision Tree, K-Nearest Neighbors, Random Forest, Voting Classifier
+
+Best Model: Voting Classifier
+
+Model Performance Summary:
+              model  accuracy  precision   recall  f1_score      auc
+Logistic Regression  0.803279   0.800000 0.848485  0.823529 0.871212
+      Decision Tree  0.803279   0.818182 0.818182  0.818182 0.801948
+K-Nearest Neighbors  0.803279   0.783784 0.878788  0.828571 0.862554
+      Random Forest  0.786885   0.794118 0.818182  0.805970 0.863636
+  Voting Classifier  0.819672   0.823529 0.848485  0.835821      NaN
+
+Key Findings:
+- The best performing model is Voting Classifier with F1-score of 0.8358
+- This model achieved an accuracy of 0.8197
+
+Analysis:
+1. Random Forest (Ensemble Learning) generally performs well due to its ability to handle complex relationships
+2. Logistic Regression provides good interpretability but may underperform on non-linear relationships
+3. Decision Tree can overfit but performs well when tuned properly
+4. KNN requires proper scaling and neighbor selection
+
+Recommendations:
+- Use Voting Classifier for production deployment
+- Consider hyperparameter tuning for better performance
+- Monitor model performance on new data regularly
+- Consider ensemble methods for improved robustness
+
+Files Generated:
+- Model comparison: reports/model_comparison.csv, reports/model_comparison.xlsx
+- Visualizations: reports/figures/
+- Best model: models/best_model.pkl
